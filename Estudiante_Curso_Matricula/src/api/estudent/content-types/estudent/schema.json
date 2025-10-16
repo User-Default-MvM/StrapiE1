@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "estudents",
+  "info": {
+    "singularName": "estudent",
+    "pluralName": "estudents",
+    "displayName": "Estudent"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "LatsName": {
+      "type": "string",
+      "required": true
+    },
+    "DateBirth": {
+      "type": "date",
+      "required": true
+    },
+    "Email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    },
+    "Phone": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "minLength": 10,
+      "maxLength": 13
+    },
+    "FK_matriculas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::matricula.matricula",
+      "mappedBy": "FK_estudent"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "matriculas",
+  "info": {
+    "singularName": "matricula",
+    "pluralName": "matriculas",
+    "displayName": "Matricula"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "FK_course": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::course.course",
+      "inversedBy": "FK_matriculas"
+    },
+    "FK_estudent": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::estudent.estudent",
+      "inversedBy": "FK_matriculas"
+    }
+  }
+}

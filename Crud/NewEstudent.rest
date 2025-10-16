@@ -1,0 +1,13 @@
+# GET  http://localhost:1337/api/estudents
+# POST http://localhost:1337/api/estudents/new-estudent
+Authorization: bearer 98d05f6a53aafc340ba0a49023bf5df622e8ca13ea361df1dc415fef9e9241d78b13e079dafb96fda80033f0a89e3718b96c59c4e9af59b1020323e9ea32c7b2e40356c9c21d1dd11869b680be567b4fd4bc67ee92db663aa3f8ce3aae7681d543cca8cb72d3ffee7f8da88af9afb4dfa39051275ec7467d2632a89e391ce2ef
+Content-Type: application/json
+
+{
+  "Name": "Juan",
+  "LatsName": "Cotes",
+  "DateBirth": "2006-01-11",
+  "Email": "Juan@gmail.com",
+  "Phone": "3507427337"
+}
+
